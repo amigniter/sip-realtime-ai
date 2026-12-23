@@ -206,6 +206,6 @@ This public repository does not distribute or license the proprietary gateway so
 <p align="center">
   <strong>Native media. Realtime intelligence. Your infrastructure.</strong><br>
   <a href="https://modrealtime.ai">
-  <img src="assets/logo.svg" width="160" alt="Logo>modrealtime.ai"
+  <img src="assets/logo.svg" width="160" alt="Logo>modrealtime.ai">
   </a>
 </p>
