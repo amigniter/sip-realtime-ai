@@ -205,6 +205,7 @@ This public repository does not distribute or license the proprietary gateway so
 
 <p align="center">
   <strong>Native media. Realtime intelligence. Your infrastructure.</strong><br>
-  <a href="https://modrealtime.ai">modrealtime.ai</a><br>
-  Developed by AMSOFTSWITCH LTD
+  <a href="https://modrealtime.ai">
+  <img src="assets/logo.svg" width="modrealtime.ai" alt="Logo>modrealtime.ai>
+  </a>
 </p>
