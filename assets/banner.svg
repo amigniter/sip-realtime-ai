@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="1200" height="220" version="1.1" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="linearGradient2" x1="9.5459" x2="1190.2" y1="-16.23" y2="212.05" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#f6f6f6" offset="0"/>
+   <stop stop-color="#eef3f8" offset="1"/>
+  </linearGradient>
+ </defs>
+ <rect width="1200" height="220" ry="30.365" fill="url(#linearGradient2)" stroke="#dbe3eb" stroke-linecap="round"/>
+ <g stroke-linecap="round">
+  <rect x="539.1" y="53.052" width="318.33" height="153.8" rx="17.168" ry="17.168" fill="#f5f8fb" stroke="#dbe3eb"/>
+  <rect x="872.43" y="53.052" width="318.33" height="153.8" rx="17.168" ry="17.168" fill="#f5f8fb" stroke="#dbe3eb"/>
+  <text x="396.38458" y="43.637951" fill="#101828" font-family="Outfit" font-size="42.667px" font-weight="800" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="396.38458" y="43.637951">SIP Realtime AI</tspan></text>
+ </g>
+ <g font-size="21.333px" stroke-linecap="round">
+  <g fill="#244a77" font-family="Outfit">
+   <text x="74.821152" y="93.053192" font-weight="800" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="74.821152" y="93.053192">SELF-HOSTED VOICE AI GATEWAY</tspan></text>
+   <text x="25.620571" y="150.12363" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="25.620571" y="150.12363">Three transports. <tspan fill="#18786f" font-family="Outfit" font-size="21.333px" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">One Voice AI Engine.</tspan> Full Control.</tspan></text>
+   <text x="89.494263" y="120.23904" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="89.494263" y="120.23904">Native C++17 · Linux · No media proxy</tspan></text>
+  </g>
+  <text x="564.78827" y="76.542473" fill="#526174" font-family="Outfit" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal" xml:space="preserve"><tspan x="564.78827" y="76.542473">5 Providers + Custom WS/WSS</tspan><tspan x="564.78827" y="103.20872">Embedded Lua 5.4</tspan><tspan x="564.78827" y="129.87497">WSS EventBus Control</tspan><tspan x="564.78827" y="156.54123">Live AI Switching &amp; Failover</tspan><tspan x="564.78827" y="183.20747">Live per-call statistics</tspan></text>
+  <text x="900.08228" y="77.522064" fill="#526174" font-family="Sans" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal" xml:space="preserve"><tspan x="900.08228" y="77.522064">Opus · PCMU · PCMA</tspan><tspan x="900.08228" y="104.18869">Full duplex audio &amp; barge-in</tspan><tspan x="900.08228" y="130.85532">SIP DTMF · RFC 4733</tspan><tspan x="900.08228" y="157.52194">WAV playback &amp; recording</tspan><tspan x="900.08228" y="184.18857">FreeSWICTH &amp; Asterisk</tspan></text>
+ </g>
+ <g transform="translate(-37.045 31.478)">
+  <rect x="51.331" y="145.03" width="116.95" height="28.051" rx="7" ry="7" fill="#f5f8fb" stroke="#dbe3eb" stroke-width=".94934"/>
+  <text x="109.80655" y="164.05965" fill="#244a77" font-family="'DejaVu Sans', Arial, sans-serif" font-size="14px" font-weight="700" text-anchor="middle">SIP/SRTP</text>
+ </g>
+ <g transform="translate(94.263 31.478)">
+  <rect x="51.331" y="145.03" width="116.95" height="28.051" rx="7" ry="7" fill="#f5f8fb" stroke="#dbe3eb" stroke-width=".94934"/>
+  <text x="109.80655" y="164.05965" fill="#244a77" font-family="'DejaVu Sans', Arial, sans-serif" font-size="14px" font-weight="700" text-anchor="middle">WebRTC</text>
+ </g>
+ <g transform="translate(222.13 31.478)">
+  <rect x="51.331" y="145.03" width="116.95" height="28.051" rx="7" ry="7" fill="#f5f8fb" stroke="#dbe3eb" stroke-width=".94934"/>
+  <text x="109.80655" y="164.05965" fill="#244a77" font-family="'DejaVu Sans', Arial, sans-serif" font-size="14px" font-weight="700" text-anchor="middle">WS / WSS</text>
+ </g>
+ <g transform="translate(353.7 31.478)">
+  <rect x="51.331" y="145.03" width="116.95" height="28.051" rx="7" ry="7" fill="#f5f8fb" stroke="#dbe3eb" stroke-width=".94934"/>
+  <text x="109.80655" y="164.05965" fill="#244a77" font-family="'DejaVu Sans', Arial, sans-serif" font-size="14px" font-weight="700" text-anchor="middle">Lua 5.4</text>
+ </g>
+ <g fill="none" stroke="#18786f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+  <path d="m546.36 70.987 4 4 8-9"/>
+  <path d="m546.72 98.428 4 4 8-9"/>
+  <path d="m546.72 124.43 4 4 8-9"/>
+  <path d="m546.72 151.14 4 4 8-9"/>
+  <path d="m546.72 177.5 4 4 8-9"/>
+  <path d="m881.82 71.709 4 4 8-9"/>
+  <path d="m882.19 99.15 4 4 8-9"/>
+  <path d="m882.19 125.15 4 4 8-9"/>
+  <path d="m882.19 151.87 4 4 8-9"/>
+  <path d="m882.19 178.23 4 4 8-9"/>
+ </g>
+ <path d="m75.915 17.83c-0.64319-9e-3 -1.2223 0.0763-1.752 0.23047v6.7461c-0.30672-0.19342-0.63758-0.36206-0.99219-0.50391-0.85333-0.36266-1.7706-0.54297-2.752-0.54297-1.536 0-2.8792 0.35264-4.0312 1.0566-1.1307 0.68266-2.0281 1.6416-2.6895 2.8789-0.64 1.2373-0.95898 2.6459-0.95898 4.2246 0 1.5573 0.31898 2.9541 0.95898 4.1914 0.66134 1.216 1.5687 2.1769 2.7207 2.8809s2.4853 1.0547 4 1.0547c0.98133 0 1.8986-0.19217 2.752-0.57617 0.39192-0.18616 0.75447-0.39987 1.0879-0.64453v0.90039h5.4727v-20.932c-1.4942-0.67081-2.7444-0.94988-3.8164-0.96484zm-23.16 5.8652c-1.664 0-3.1578 0.36256-4.4805 1.0879-1.3227 0.704-2.3668 1.6748-3.1348 2.9121-0.74667 1.216-1.1211 2.6028-1.1211 4.1602 0 1.5573 0.38434 2.9659 1.1523 4.2246 0.768 1.2373 1.8022 2.218 3.1035 2.9434 1.3227 0.704 2.8264 1.0566 4.5117 1.0566 1.664 0 3.1479-0.35264 4.4492-1.0566 1.3227-0.72534 2.3568-1.706 3.1035-2.9434 0.768-1.2587 1.1523-2.6673 1.1523-4.2246s-0.38434-2.9442-1.1523-4.1602c-0.768-1.2373-1.814-2.2081-3.1367-2.9121-1.3013-0.72533-2.7833-1.0879-4.4473-1.0879zm-26.145 0.0644c-1.1947 0-2.2606 0.24566-3.1992 0.73633-0.32115 0.16787-0.62028 0.3589-0.89648 0.57422v-0.99023h-2.3175l-3.2508 3.3848v12.262h5.5684v-9.0547c0-0.448 0.0852-0.82242 0.25586-1.1211 0.192-0.32 0.44758-0.56371 0.76758-0.73437 0.32-0.17067 0.69442-0.25782 1.1211-0.25782 0.59733 0 1.0986 0.19217 1.5039 0.57617 0.40533 0.36267 0.60742 0.87578 0.60742 1.5371v9.0547h5.5684v-9.0547c0-0.448 0.0852-0.82242 0.25586-1.1211 0.192-0.32 0.44758-0.56371 0.76758-0.73437 0.34133-0.17067 0.71576-0.25782 1.1211-0.25782 0.59733 0 1.0986 0.19217 1.5039 0.57617 0.40533 0.36267 0.60742 0.87578 0.60742 1.5371v9.0547h5.5684v-9.5039c0-1.344-0.27737-2.4951-0.83203-3.4551-0.53334-0.98134-1.2802-1.7282-2.2402-2.2402s-2.0477-0.76758-3.2637-0.76758c-1.28 0-2.433 0.27737-3.457 0.83204-0.54967 0.29237-1.0336 0.65446-1.4551 1.0879-0.40409-0.46287-0.87904-0.84673-1.4238-1.1524-0.85333-0.512-1.8142-0.76758-2.8809-0.76758zm44.832 4.959c0.59733 0 1.1204 0.13868 1.5684 0.41601 0.46934 0.27733 0.83189 0.65176 1.0879 1.1211 0.25599 0.46934 0.38476 1.0122 0.38476 1.6309 0 0.64-0.13868 1.2066-0.41601 1.6973-0.25601 0.46933-0.60865 0.84181-1.0566 1.1191-0.448 0.256-0.98094 0.38477-1.5996 0.38477-0.57601 0-1.099-0.13869-1.5684-0.41602-0.46933-0.27733-0.83189-0.65176-1.0879-1.1211-0.25601-0.49067-0.38477-1.0454-0.38477-1.6641 0-0.59733 0.12876-1.1303 0.38477-1.5996 0.27733-0.49066 0.63988-0.87501 1.0879-1.1523 0.46934-0.27733 1.0023-0.41601 1.5996-0.41601z" fill="#1f3a6b"/>
+ <text transform="scale(.99034 1.0098)" x="80.641235" y="36.762566" fill="#000000" font-family="Gilroy" font-size="23.768px" font-weight="800" stroke-linecap="round" stroke-width=".99034" vector-effect="non-scaling-stroke" style="-inkscape-stroke:hairline;font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="80.641235" y="36.762566" stroke-width=".99034">realtime.ai</tspan></text>
+ <g fill="#fff" stroke-linecap="round" stroke-width=".37491">
+  <path d="m58.522 30.011c-0.59226 7.2e-4 -1.0722 0.48066-1.0729 1.0729v1.8846c7.1e-4 0.59226 0.48065 1.0722 1.0729 1.0729 0.59321 6.4e-4 1.0639-0.45675 1.075-1.0877v-1.8994c-3.6e-4 -0.55264-0.4818-1.0441-1.075-1.0434z" vector-effect="non-scaling-stroke" style="-inkscape-stroke:hairline"/>
+  <path d="m51.127 25.454c-0.59226 7.1e-4 -1.0722 0.48065-1.0729 1.0729v10.616c7.1e-4 0.59226 0.48065 1.0722 1.0729 1.0729 0.59321 6.4e-4 1.0639-0.45675 1.075-1.0877v-10.63c-3.5e-4 -0.55265-0.48179-1.0441-1.075-1.0434z" vector-effect="non-scaling-stroke" style="-inkscape-stroke:hairline"/>
+  <path d="m54.94 27.415c-0.59225 7.1e-4 -1.0722 0.48065-1.0729 1.0729v6.8024c7.2e-4 0.59225 0.48066 1.0722 1.0729 1.0729 0.59322 6.4e-4 1.0639-0.45676 1.075-1.0877v-6.8171c-3.6e-4 -0.55265-0.48179-1.0441-1.075-1.0434z" vector-effect="non-scaling-stroke" style="-inkscape-stroke:hairline"/>
+  <path d="m47.607 29.564c-0.59225 7.1e-4 -1.0722 0.48065-1.0729 1.0729v2.9404c7.2e-4 0.59226 0.48066 1.0722 1.0729 1.0729 0.59321 6.4e-4 1.0639-0.45675 1.075-1.0877v-2.9551c-3.6e-4 -0.55264-0.4818-1.0441-1.075-1.0434z" vector-effect="non-scaling-stroke" style="-inkscape-stroke:hairline"/>
+ </g>
+</svg>

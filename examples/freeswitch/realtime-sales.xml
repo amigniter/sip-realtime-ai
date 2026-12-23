@@ -1,0 +1,7 @@
+<extension name="realtime_sales">
+    <condition field="destination_number" expression="^8899$">
+        <action application="set" data="realtime_endpoint_url=wss://gateway.example.com:8081"/>
+        <action application="set" data="realtime_endpoint_token=YOUR_TOKEN"/>
+        <action application="bridge" data="realtime_ai/sales"/>
+    </condition>
+</extension>
