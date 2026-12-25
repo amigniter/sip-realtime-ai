@@ -1,0 +1,21 @@
+services:
+  sip-realtime-ai:
+    image: ${IMAGE:-amigniter/sip-realtime-ai:latest}
+    container_name: sip-realtime-ai
+    network_mode: host
+    restart: unless-stopped
+    stop_grace_period: 10s
+    tty: true
+
+    volumes:
+      - ./config:/etc/sip_realtime_ai:ro
+      - ./data:/var/lib/sip_realtime_ai:rw
+
+    security_opt:
+      - no-new-privileges:true
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -5,12 +5,22 @@
 <p align="center">
   <a href="https://modrealtime.ai/sip-realtime-ai">Product website</a> ·
   <a href="https://modrealtime.ai/downloads">Download free</a> ·
+  <a href="https://hub.docker.com/r/amigniter/sip-realtime-ai">Docker Hub</a> ·
   <a href="https://modrealtime.ai/docs/sip-realtime-ai">Documentation</a> ·
   <a href="https://modrealtime.ai/live-demo">Live demo</a>
 </p>
 
 <p align="center">
-  <strong>SIP · WebRTC · WS/WSS</strong> &nbsp;|&nbsp; C++17 &nbsp;|&nbsp; Lua 5.4 &nbsp;|&nbsp; Linux / Debian 13
+  <strong>SIP · WebRTC · WS/WSS</strong> &nbsp;|&nbsp; C++17 &nbsp;|&nbsp; Lua 5.4 &nbsp;|&nbsp; Linux · Docker
+</p>
+
+<p align="center">
+  <a href="https://hub.docker.com/r/amigniter/sip-realtime-ai">
+    <img src="https://img.shields.io/docker/pulls/amigniter/sip-realtime-ai?logo=docker&label=Docker%20pulls" alt="Docker pulls">
+  </a>
+  <a href="https://hub.docker.com/r/amigniter/sip-realtime-ai/tags">
+    <img src="https://img.shields.io/docker/v/amigniter/sip-realtime-ai?sort=semver&logo=docker&label=Docker" alt="Docker version">
+  </a>
 </p>
 
 **SIP Realtime AI** is a self-hosted, programmable voice gateway that connects phone calls, browser sessions and native WebSocket audio clients directly to realtime speech-to-speech AI services.
@@ -164,6 +174,29 @@ Trusted native audio clients can connect directly to `/endpoint/<profile>` using
 
 ## Get started
 
+### Docker deployment
+
+Deploy SIP Realtime AI on any supported Linux AMD64 host with Docker
+and Docker Compose. The official image includes all runtime dependencies
+and runs in Community Edition mode with up to 10 concurrent calls.
+
+```bash
+git clone https://github.com/amigniter/sip-realtime-ai.git
+cd sip-realtime-ai/docker
+sudo ./setup.sh
+```
+
+Configure your network settings and AI provider in
+`config/sip_realtime_ai.xml`, then start the gateway:
+
+```bash
+sudo docker compose up -d
+```
+
+[Docker Installation Guide →](docker/README.md) · [Docker Hub →](https://hub.docker.com/r/amigniter/sip-realtime-ai)
+
+### Native Linux installation
+
 1. Download the **Debian 13 (amd64)** Community Edition package from the [official downloads page](https://modrealtime.ai/downloads).
 2. Install the package using the [installation guide](https://modrealtime.ai/installation), which covers direct packages and the official APT repository.
 3. Configure the gateway under `/etc/sip_realtime_ai/`: listener settings, credentials and at least one AI profile.
@@ -180,6 +213,8 @@ Use the [documentation](https://modrealtime.ai/docs/sip-realtime-ai) for network
 
 ## Resources
 
+- [Docker installation guide](docker/README.md)
+- [Official Docker image](https://hub.docker.com/r/amigniter/sip-realtime-ai)
 - [Product overview](https://modrealtime.ai/sip-realtime-ai)
 - [Downloads](https://modrealtime.ai/downloads) and [installation](https://modrealtime.ai/installation)
 - [Gateway documentation](https://modrealtime.ai/docs/sip-realtime-ai)
